@@ -2,7 +2,7 @@
 게임에 처음 접속하면 보이는 씬  
 게임 시작, 게임 방법, 만든이 등을 볼 수 있습니다.
 
-![image](https://github.com/unagi11/Whodunit_RE/assets/18459532/757700cb-79f0-4ebd-9f1a-ed28f7815041)
+![image](https://github.com/unagi11/Whodunit_RE/assets/18459532/3588483c-5866-43ff-a4ab-d483ee98465e)
 
 ### 인게임
 게임 시작을 누르면 입장하게 되는 씬  
