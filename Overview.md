@@ -14,3 +14,4 @@
 - 이벤트 발생시 캐릭터간의 텍스트 대화
 - 어떤 사물이나 공간을 관찰할수있는 팝업 창
 - 수집한 정보를 통해 정답 맞추기
+- [UX 정보구조도](https://excalidraw.com/#room=39e06a522913abc8e2bb,bOEjzYbnbJsUmbegO-t1ig)
